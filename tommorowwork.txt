@@ -1,0 +1,14 @@
+# Tasks for Tomorrow: Sanity & Daily Vlog Integration
+
+1. Connect Sanity CMS:
+   - Create the Sanity account and project ID for Dr. Singla.
+   - Update `NEXT_PUBLIC_SANITY_PROJECT_ID` in `.env.local`.
+   - Verify the `/admin` Studio loads correctly and allows login.
+
+2. Daily Blog Implementation:
+   - Re-enable the `<DailyBlog />` component in `app/page.tsx` (it was hidden for today's client demo).
+   - Test publishing a Vlog via the Sanity Studio.
+   - Confirm the 24-hour auto-hide GROQ query works correctly.
+
+3. Final UI Polish:
+   - Review the new Daily Vlog cards on desktop and mobile to ensure they perfectly match the Navy/Gold theme.
